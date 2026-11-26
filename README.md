@@ -40,7 +40,7 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Netwatch**](https://github.com/kayombo-falcom/Netwatch-frontend) | LAN monitoring: device discovery, OS detection, Wi-Fi info, speed test | Next.js · Django · PostgreSQL · Docker |
-| [**Wajibika Kidigitali**](https://github.com/kayombo-falcom/wajibika-kidigitali-AI-demo) | AI civic assistant demo for public budgets, in Kiswahili & English, over WhatsApp, USSD and SMS | HTML · JS |
+| [**Wajibika Kidigitali**](https://github.com/kayombo-falcom/wajibika-kidigitali-AI-demo) | AI civic assistant demo for public budgets, in Kiswahili & English, over WhatsApp, USSD and SMS. [Live demo](https://kayombo-falcom.github.io/wajibika-kidigitali-AI-demo/) | HTML · JS |
 | [**Portfolio**](https://github.com/kayombo-falcom/My-dev) | My personal site and blog with an admin panel | React · Vite · Tailwind |
 | **NetBilling** *(private)* | Wi-Fi hotspot billing: packages, mobile-money payments, MikroTik + RADIUS | Next.js · NestJS · PostgreSQL · Redis |
 
