@@ -1,13 +1,13 @@
-# Hi, I'm Hirorims Kayombo 👋
+# Hi, I'm Hirorims Kayombo
 
 **Full-stack developer & graphic designer.** I build network, billing and civic-tech systems, from the router to the UI.
 
-- 🛰 Building **NetBilling**, a Wi-Fi hotspot billing platform (MikroTik, FreeRADIUS, mobile money)
-- 📡 Building **Netwatch**, a LAN monitoring dashboard with live device discovery
-- 🎨 Designing clean interfaces in Figma, Photoshop and Illustrator
-- 🌐 Portfolio: **[hirorims.netlify.app](https://hirorims.netlify.app/)**
+- Building **NetBilling**, a Wi-Fi hotspot billing platform (MikroTik, FreeRADIUS, mobile money)
+- Building **Netwatch**, a LAN monitoring dashboard with live device discovery
+- Designing clean interfaces in Figma, Photoshop and Illustrator
+- Portfolio: **[hirorims.netlify.app](https://hirorims.netlify.app/)**
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Frontend**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -35,7 +35,7 @@
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?logo=adobeillustrator&logoColor=white)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -44,15 +44,15 @@
 | [**Portfolio**](https://github.com/kayombo-falcom/My-dev) | My personal site and blog with an admin panel | React · Vite · Tailwind |
 | **NetBilling** *(private)* | Wi-Fi hotspot billing: packages, mobile-money payments, MikroTik + RADIUS | Next.js · NestJS · PostgreSQL · Redis |
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=kayombo-falcom&show_icons=true&count_private=true&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kayombo-falcom&layout=compact&hide_border=true)
 
-## 📫 Let's connect
+## Let's connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hirorims.netlify.app-00C7B7?logo=netlify&logoColor=white)](https://hirorims.netlify.app/)
 <!-- Add your links: -->
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE) -->
 
-💬 Open to freelance work and collaboration on network, billing and civic-tech projects.
+Open to freelance work and collaboration on network, billing and civic-tech projects.
