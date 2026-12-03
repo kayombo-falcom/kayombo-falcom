@@ -35,6 +35,19 @@
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?logo=adobeillustrator&logoColor=white)
 
+**Desktop & Mobile**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Windows Desktop](https://img.shields.io/badge/Windows_Desktop-0078D6?logo=windows&logoColor=white)
+
+**Tools**
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?logo=visualstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
 ## Featured Projects
 
 | Project | What it is | Stack |
@@ -43,6 +56,7 @@
 | [**Wajibika Kidigitali**](https://github.com/kayombo-falcom/wajibika-kidigitali-AI-demo) | AI civic assistant demo for public budgets, in Kiswahili & English, over WhatsApp, USSD and SMS. [Live demo](https://kayombo-falcom.github.io/wajibika-kidigitali-AI-demo/) | HTML · JS |
 | [**Portfolio**](https://github.com/kayombo-falcom/My-dev) | My personal site and blog with an admin panel | React · Vite · Tailwind |
 | **NetBilling** *(private)* | Wi-Fi hotspot billing: packages, mobile-money payments, MikroTik + RADIUS | Next.js · NestJS · PostgreSQL · Redis |
+| [**KayCast**](https://github.com/kayombo-falcom/kaycast) | Live TV from around the world for Windows: browse by country, live player with automatic stream fallback | Flutter · Dart · media_kit · SQLite |
 
 ## GitHub Stats
 
